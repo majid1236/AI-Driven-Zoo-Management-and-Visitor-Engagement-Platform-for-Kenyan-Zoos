@@ -1,0 +1,2 @@
+# AI-Driven-Zoo-Management-and-Visitor-Engagement-Platform-for-Kenyan-Zoos
+AI-powered web platform for Kenyan zoos that combines wildlife monitoring, behavior analysis, visitor engagement, sponsorship management, and educational tools. Features role-based dashboards, real-time animal tracking, intelligent alerts, and interactive digital experiences to support conservation, education, and operational efficiency.
