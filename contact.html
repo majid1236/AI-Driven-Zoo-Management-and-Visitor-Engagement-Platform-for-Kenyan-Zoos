@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - AI Zoo Visitor & Wildlife Platform</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="header-section fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/logo.png" alt="Zoo Logo" width="40" height="40" class="d-inline-block align-text-top me-2">
+                    Zoo
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarAnimals" role="button" data-bs-toggle="dropdown" aria-expanded="false">Animals</a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarAnimals">
+                                <li><a class="dropdown-item" href="birds.html">Birds</a></li>
+                                <li><a class="dropdown-item" href="fish.html">Fish</a></li>
+                                <li><a class="dropdown-item" href="reptiles.html">Reptiles</a></li>
+                                <li><a class="dropdown-item" href="amphibians.html">Amphibians</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="tickets.html">Book Tickets</a></li>
+                        <li class="nav-item"><a class="nav-link" href="vacancies.php">Vacancies</a></li>
+                        <li class="nav-item"><a class="nav-link" href="events.php">Events</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarRegister" role="button" data-bs-toggle="dropdown" aria-expanded="false">Register</a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarRegister">
+                                <li><a class="dropdown-item" href="visitor-registration.html">Visitor Registration</a></li>
+                                <li><a class="dropdown-item" href="sponsor-registration.html">Sponsor Registration</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link btn btn-success text-white" href="login.html">Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="py-5 contact-page-section">
+        <div class="container">
+            <h1 class="text-center mb-4 text-white">Contact Us</h1>
+            <p class="text-center lead text-white">We would love to hear from you. Fill out the form below or find us on the map.</p>
+
+            <div class="row mt-5">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="card p-4 shadow-sm h-100">
+                        <h4 class="mb-3">Send Us a Message</h4>
+                        <form action="submit_form.php" method="POST">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Your Name</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <select class="form-select" id="subject" name="subject" required>
+                                    <option selected disabled value="">Choose...</option>
+                                    <option value="New Booking Inquiry">New Booking Inquiry</option>
+                                    <option value="Sponsorship & Partnership">Sponsorship & Partnership</option>
+                                    <option value="General Question">General Question</option>
+                                    <option value="Website Issue">Website Issue</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="card p-4 shadow-sm h-100">
+                        <h4 class="mb-3">Find Us</h4>
+                        <div class="ratio ratio-16x9 mb-3">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8507851677323!2d36.75056721475402!3d-1.2608358990714782!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1704e0e56d75%3A0xc66513511e61793a!2sLoresho%2C%20Nairobi%2C%20Kenya!5e0!3m2!1sen!2ske!4v1628173950444!5m2!1sen!2ske" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                        <p class="mt-3">
+                            <strong>Address:</strong> Zoo Management System, Loresho, Nairobi, Kenya<br>
+                            <strong>Phone:</strong> +254712345678<br>
+                            <strong>Email:</strong> info@zoomanagement.com
+                        </p>
+                        <h5 class="mt-4">Connect with us</h5>
+                        <div class="d-flex social-icons">
+                            <a href="https://facebook.com" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://twitter.com" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="https://instagram.com" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="mailto:info@zoomanagement.com" class="text-white"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row justify-content-between">
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <h5>Our Vision for Wildlife Management</h5>
+                    <p>The Harambee Zoo Management System is dedicated to streamlining every aspect of modern zoo operations. From meticulously tracking animal health and feeding schedules to managing visitor data and conservation efforts, our system provides a comprehensive, intuitive platform.</p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5>Popular Animals</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="mammals.html" class="text-white text-decoration-none">Mammals</a></li>
+                        <li><a href="reptiles.html" class="text-white text-decoration-none">Reptiles & Amphibians</a></li>
+                        <li><a href="birds.html" class="text-white text-decoration-none">Birds</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5>Our Location</h5>
+                    <p>Zoo Management System<br>Loresho Near Westgate Mall<br>Apartment 126 Fest Avenue<br>Mobile + 254712345678</p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5>Connect with us</h5>
+                    <div class="d-flex social-icons">
+                        <a href="https://facebook.com" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:info@zoomanagement.com" class="text-white"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h5>Contact Us</h5>
+                    <p>You can contact us using the form on our Contact Us page.</p>
+                </div>
+            </div>
+            <div class="text-center pt-4 border-top">
+                <p>© 2025 - Zoo Management System</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
